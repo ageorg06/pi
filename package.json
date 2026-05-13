@@ -1,0 +1,17 @@
+{
+  "name": "@arcano-co/pi",
+  "version": "1.0.0",
+  "description": "Arcano Co team pi coding agent configuration — extensions, skills, agents, and settings",
+  "keywords": ["pi-package", "pi-config", "arcano-co"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/arcano-co/pi"
+  },
+  "license": "MIT",
+  "pi": {
+    "extensions": ["./extensions"],
+    "skills": ["./skills"],
+    "prompts": ["./prompts"],
+    "themes": ["./themes"]
+  }
+}

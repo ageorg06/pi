@@ -1,0 +1,13 @@
+{
+  "lastChangelogVersion": "0.74.0",
+  "defaultProvider": "opencode-go",
+  "defaultModel": "deepseek-v4-pro",
+  "defaultThinkingLevel": "xhigh",
+  "theme": "light",
+  "packages": [
+    "npm:pi-mcp-adapter",
+    "npm:pi-agent-extensions",
+    "npm:pi-modes",
+    "npm:pi-memory"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "_comment": "Create auth.json with your API keys. This file is gitignored.",
+  "anthropic": {
+    "type": "oauth",
+    "refresh": "sk-ant-ort01-...",
+    "access": "sk-ant-oat01-..."
+  }
+}

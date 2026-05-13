@@ -1,0 +1,22 @@
+# Secrets — never commit
+auth.json
+*.token
+*.key
+*.secret
+
+# Session data (personal, potentially large)
+sessions/
+
+# MCP caches (regenerated on use)
+mcp-cache.json
+mcp-npx-cache.json
+mcp-oauth/
+
+# Runtime artifacts
+*.log
+memory/
+scratchpad/
+
+# OS files
+.DS_Store
+Thumbs.db
